@@ -1,0 +1,6 @@
+{
+  "name": "GASCO Innovation Platform",
+  "description": "Interactive prototype for the internal GASCO Innovation Platform, featuring multi-role workflows, interactive status transitions, custom idea scoring, and dynamic dashboards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

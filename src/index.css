@@ -1,0 +1,19 @@
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Cairo", "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  
+  --color-gasco-blue: #002D62;
+  --color-gasco-green: #00843D;
+  --color-gasco-bg: #F4F7F6;
+  --color-gasco-dark: #071527;
+  --color-gasco-accent: #E6F3EC;
+  --color-gasco-blue-light: #EBF2FA;
+}
+
+@variant dark (&:where(.dark, .dark *));
+
+
+

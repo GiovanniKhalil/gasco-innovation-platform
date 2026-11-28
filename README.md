@@ -1,11 +1,19 @@
-<div align="center">
+# GASCO Enterprise Innovation Platform
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+A multi-role enterprise innovation management platform built to streamline internal employee proposal lifecycles, structured evaluations, and executive decision-making.
 
-  <h1>Built with AI Studio</h2>
+---
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+## Key Features
+- **6-Stage Operational Pipeline:** End-to-end tracking for employee innovation proposals from initial submission to final approval and implementation.
+- **Role-Based Access Control (RBAC):** Granular permissions supporting 7 distinct organizational persona types.
+- **Automated Scoring Engine:** Multi-criteria 100-point evaluation matrices integrated with Google Gemini AI APIs for structured proposal analysis.
+- **Reactive Bento-Grid Dashboard:** Real-time data telemetry and KPIs with full Arabic/English (RTL/LTR) localization.
+- **Automated Reporting:** Built-in export engines to generate structured CSV and Excel reports for management review.
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+---
 
-</div>
+## Tech Stack
+- **Frontend:** React 19, TypeScript, Vite, Tailwind CSS (RTL/LTR)
+- **AI Integration:** Google Gemini API
+- **Backend & Architecture:** Express.js, 6-Stage Workflow Engine, 7-Persona RBAC
