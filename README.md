@@ -2,6 +2,8 @@
 
 A multi-role enterprise innovation management platform built to streamline internal employee proposal lifecycles, structured evaluations, and executive decision-making.
 
+**Live Demo:** [GASCO Enterprise Innovation Platform](https://gasco-innovation-platform.vercel.app/)
+
 ---
 
 ## Key Features
